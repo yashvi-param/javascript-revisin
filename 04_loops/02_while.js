@@ -10,6 +10,21 @@
 
 // console.log("sum of total  number is ", sum);
 
+let num = 1;
+
+while(num >= 100){
+    console.log(num);
+    num ++
+}
+
+
+let num = 100;
+
+while(num >= 1){
+    console.log(num);
+    num --
+}
+
 // let num = 1;
 
 // let sum = 0;
@@ -22,12 +37,6 @@
 
 
 
-let num = 100;
 
-let sum = 0;
-
-while(num >= 100){
-    console.log()
-}
 
 
