@@ -92,7 +92,21 @@
 
 // while (num <= 1000) {
 //   if (num % 2 === 0) {
-//     console.log(num);
+//     sum = num + sum;
 //   }
-//   num++;
+//   num ++;
 // }
+// console.log("sum of even number of 1000", sum)
+
+
+let num = 1;
+
+let sum = 0;
+
+while (num <= 1000) {
+  if (num % 2 !== 0) {
+    sum = num + sum;
+  }
+  num ++;
+}
+console.log("sum of odd number of 1000", sum)
