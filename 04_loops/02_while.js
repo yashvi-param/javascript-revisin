@@ -125,15 +125,28 @@
 // }
 
 
-let num = 1;
+// let num = 1;
 
-let factorial = 1;
+// let factorial = 1;
 
 
-while(num <= 5){
-    factorial = num * factorial;
-    num ++;
-}
-console.log("factorial of number 1 to 5", factorial)
+// while(num <= 5){
+//     factorial = num * factorial;
+//     num ++;
+// }
+// console.log("factorial of number 1 to 5", factorial)
+
+// let num = 1;
+
+// let count = 0;
+
+// while(num <= 500){
+//     if(num % 7 === 0){
+//        count ++;
+//     }
+//     num ++;
+// }
+// console.log("this number is divisable by 7:", count)
+
 
 
