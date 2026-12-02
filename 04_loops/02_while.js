@@ -116,3 +116,24 @@
 //   console.log(num * 5);
 //   num++;
 // }
+
+// let num = 1;
+
+// while (num <= 10) {
+//   console.log(num * 7);
+//   num++;
+// }
+
+
+let num = 1;
+
+let factorial = 1;
+
+
+while(num <= 5){
+    factorial = num * factorial;
+    num ++;
+}
+console.log("factorial of number 1 to 5", factorial)
+
+
