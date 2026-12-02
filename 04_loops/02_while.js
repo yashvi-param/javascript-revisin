@@ -17,7 +17,6 @@
 //     num ++
 // }
 
-
 // let num = 100;
 
 // while(num >= 1){
@@ -34,8 +33,6 @@
 //     num++;
 // }
 // console.log("sum of total number is ", sum)
-
-
 
 // let num = 1;
 // let sum = 0;
@@ -61,6 +58,41 @@
 
 // console.log("Sum of even numbers is", sum)
 
+// let num = 1;
 
+// while(num <= 200){
+//     if(num % 2 === 0){
+//         console.log(num)
+//     }
+//     num ++;
+// }
 
+// let num = 1;
 
+// while(num <= 200){
+//     if(num % 2 !== 0){
+//         console.log(num)
+//     }
+//     num ++;
+// }
+
+// let num = 1;
+
+// let sum = 0;
+
+// while(num <= 500){
+//     sum = num + sum;
+//     num ++
+// }
+// console.log("sum of number is ", sum)
+
+let num = 1;
+
+let sum = 0;
+
+while (num <= 1000) {
+  if (num % 2 === 0) {
+    console.log(num);
+  }
+  num++;
+}
