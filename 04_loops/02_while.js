@@ -86,13 +86,13 @@
 // }
 // console.log("sum of number is ", sum)
 
-let num = 1;
+// let num = 1;
 
-let sum = 0;
+// let sum = 0;
 
-while (num <= 1000) {
-  if (num % 2 === 0) {
-    console.log(num);
-  }
-  num++;
-}
+// while (num <= 1000) {
+//   if (num % 2 === 0) {
+//     console.log(num);
+//   }
+//   num++;
+// }
