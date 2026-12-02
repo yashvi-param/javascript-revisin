@@ -124,11 +124,9 @@
 //   num++;
 // }
 
-
 // let num = 1;
 
 // let factorial = 1;
-
 
 // while(num <= 5){
 //     factorial = num * factorial;
@@ -148,5 +146,45 @@
 // }
 // console.log("this number is divisable by 7:", count)
 
+// let num = 12345;
+// let sum = 0;
 
+// while (num > 0) {
+//     let digit = num % 10;
+//     sum = sum + digit;
+//     num = Math.floor(num / 10);
+// }
+
+// console.log("Sum of digits is:", sum);
+
+// let num = 12345;
+// let sum = 0;
+
+// while (num > 0) {
+//     let digit = num % 10;
+//     sum = sum + digit;
+//     num = Math.floor(num / 10);
+// }
+
+// console.log("Sum of digits is:", sum);
+
+// let num = 12345;
+// let reverse = 0;
+
+// while (num > 0) {
+//   let digit = num % 10;
+//   reverse = reverse * 10 + digit;
+//   num = Math.floor(num / 10);
+// }
+// console.log("reverse of digits is:", reverse);
+
+// let num = 123456789;
+
+// let count = 1;
+
+// while(num > 9){
+//    num = Math.floor(num / 10);
+//    count ++;
+// }
+// console.log(count)
 
