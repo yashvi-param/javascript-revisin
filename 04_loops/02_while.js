@@ -199,11 +199,56 @@
 // }
 // console.log(original === reverse)
 
+// let num = 1;
 
-let num = 1;
+// while(num <= 100){
+//     if(num % 5 !== 0){
+//        console.log(num )
+//     }
+//     num ++;
+// }
 
-while(num > 100){
-    if(num % 5 === 0){
-        
-    }
-}
+// let num = 1;
+
+// let product = 1;
+
+// while (num <= 10){
+//     product = product * num;
+//     num ++;
+// }
+// console.log(product)
+
+// let num = 1;
+
+// let product = 1;
+
+// while(num <= 50){
+//     product = product * num;
+//     num++;
+// }
+// console.log(product)
+
+// let num = 1;
+
+// let product = 1;
+
+// while(num <= 100){
+//     if(num % 2 === 0){
+//         product = product * num;
+//     }
+//     num ++;
+// }
+// console.log(product)
+
+
+// let num = 1;
+
+// let sum = 0;
+
+// while(num <= 100){
+//    if(num % 2 !== 0){
+//         sum = num + sum;
+//    }
+//    num ++;
+// }
+// console.log(sum)
