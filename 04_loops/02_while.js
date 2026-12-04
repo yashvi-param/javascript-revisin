@@ -263,13 +263,40 @@
 // console.log(count)
 
 
-let num = 12321;
-let original = num;
-let reverse = 0;
+// let num = 12321;
+// let original = num;
+// let reverse = 0;
 
-while(num > 0){
-    let digit = num % 10;
-    reverse = reverse * 10 + digit;
-    num = Math.floor(num / 10);
-}
-console.log("reverse", reverse===original)
+// while(num > 0){
+//     let digit = num % 10;
+//     reverse = reverse * 10 + digit;
+//     num = Math.floor(num / 10);
+// }
+// console.log("reverse", reverse===original)
+
+
+// let num = 12345;
+
+// let product = 1;
+
+// while(num > 0){
+//     let digit = num % 10;
+//     num = Math.floor(num / 10);
+//     product = product * digit;
+// }
+// console.log("this is the product of number", product)
+
+// let num = 12345;
+// let original = num;
+// let reverse = 0;
+
+// while(num > 0){
+//     let digit = num % 10;
+//     reverse = reverse * 10 + digit;
+//     num = Math.floor(num / 10);
+// }
+// if (reverse > original) {
+//   console.log("Reverse is greater");
+// } else {
+//   console.log("Reverse is smaller");
+// }
