@@ -262,7 +262,6 @@
 // }
 // console.log(count)
 
-
 // let num = 12321;
 // let original = num;
 // let reverse = 0;
@@ -273,7 +272,6 @@
 //     num = Math.floor(num / 10);
 // }
 // console.log("reverse", reverse===original)
-
 
 // let num = 12345;
 
@@ -311,4 +309,26 @@
 // }
 // console.log(count)
 
+// let num = 12345;
 
+// let sum = 0
+
+// while(num > 0){
+//     let digit = num % 10
+//     num = Math.floor(num / 10)
+//     sum = sum + digit
+// }
+// console.log("sum of the total number", sum)
+
+let num = 12345;
+
+let count = 0;
+
+while (num > 0) {
+  let digit = num % 10;
+  if (digit % 2 === 0) {
+    count++;
+  }
+  num = Math.floor(num / 10);
+}
+console.log("count of the even number", count);
