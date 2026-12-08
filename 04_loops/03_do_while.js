@@ -1,15 +1,15 @@
-// let num = 1;
+let num = 1;
 
-// let sum = 0;
+let sum = 0;
 
-// do {
+do {
 
 
-//   sum += num;
-//     num++;
-// } while (num <= 100);
+  sum += num;
+    num++;
+} while (num <= 100);
 
-// console.log("the sum of 100 number is ", sum);
+console.log("the sum of 100 number is ", sum);
 
 // condition is not true
 // do {
