@@ -44,6 +44,44 @@
 //   num--;
 // } while (num >= 1);
 
+// let num = 1;
+
+// let sum = 0;
+
+// do {
+//   if (num % 2 === 0) {
+//     sum = sum + num;
+//   }
+//   num++;
+// } while (num <= 100);
+
+// console.log(sum);
 
 
-let number = 1;
+// let num = 1;
+
+// let sum = 0;
+
+// do {
+//   if (num % 2 !== 0) {
+//     sum = sum + num;
+//   }
+//   num++;
+// } while (num <= 100);
+
+// console.log(sum);
+
+let num = 1;
+
+let multiple = 0;
+
+do {
+  multiple = num * 7;
+  console.log(multiple);
+  num ++;
+} while (num <= 10);
+
+
+
+
+
