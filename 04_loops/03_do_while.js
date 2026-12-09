@@ -71,15 +71,15 @@
 
 // console.log(sum);
 
-let num = 1;
+// let num = 1;
 
-let multiple = 0;
+// let multiple = 0;
 
-do {
-  multiple = num * 7;
-  console.log(multiple);
-  num ++;
-} while (num <= 10);
+// do {
+//   multiple = num * 7;
+//   console.log(multiple);
+//   num ++;
+// } while (num <= 10);
 
 
 
