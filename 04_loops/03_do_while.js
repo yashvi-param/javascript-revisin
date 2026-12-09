@@ -82,6 +82,17 @@
 // } while (num <= 10);
 
 
+let num = 1;
+
+let factorial = 1;
+
+do{
+  factorial = num * factorial;
+  num ++;
+}while(num <= 5)
+
+  console.log(factorial)
+
 
 
 
