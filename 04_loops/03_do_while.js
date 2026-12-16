@@ -284,22 +284,193 @@
 
 // console.log(smallercount, greatercount)
 
-let num = 58329;
+// let num = 58329;
 
-let smallestdigit = 0;
-let secondsmallestdigit = 0;
+// let largestdigit = 0;
+// let secondlargestdigit = 0;
 
-do {
-  let digit = num % 10;
-  num = Math.floor(num / 10);
+// do {
+//     let digit = num % 10;
+//     num = Math.floor(num / 10);
 
-  if (digit > smallestdigit) {
-    secondsmallestdigit = smallestdigit;
-    smallestdigit = digit;
-  } else if (digit > secondsmallestdigit) {
-    secondsmallestdigit = digit;
-  }
-} while (num > 0);
+//     if (digit > largestdigit) {
+//         secondlargestdigit = largestdigit;
+//         largestdigit = digit;
+//     }
+//     else if (digit > secondlargestdigit) {
+//         secondlargestdigit = digit;
+//     }
 
-console.log("smallest digit:", smallestdigit);
-console.log("Second smallest digit:", secondsmallestdigit);
+// } while (num > 0);
+
+// console.log("Largest digit:", largestdigit);
+// console.log("Second largest digit:", secondlargestdigit);
+
+// let num = 58329;
+
+// let smallestdigit = 9;
+// let secondsmallestdigit = 8;
+
+// do {
+//   let digit = num % 10;
+//   num = Math.floor(num / 10);
+
+//   if (digit < smallestdigit) {
+//     secondsmallestdigit = smallestdigit;
+//     smallestdigit = digit;
+//   } else if (digit < secondsmallestdigit) {
+//     secondsmallestdigit = digit;
+//   }
+// } while (num > 0);
+
+// console.log("smallest digit:", smallestdigit);
+// console.log("Second smallest digit:", secondsmallestdigit);
+
+// let num = 58329;
+
+// let prime = 0;
+
+// do {
+//     let digit = num % 10;
+//     num = Math.floor(num / 10)
+//     if(digit === 3 || digit === 2 || digit === 5 || digit ===7){
+//         prime ++;
+//     }
+// } while (num > 0);
+
+// console.log(prime);
+
+
+
+
+// let num = 58329;
+
+// let notprime = 0;
+
+// do {
+//     let digit = num % 10;
+//     num = Math.floor(num / 10)
+//     if(digit === 8 || digit === 9){
+//         notprime ++;
+//     }
+// } while (num > 0);
+
+// console.log(notprime);
+
+
+// let num = 58329;
+
+// let sum = 0;
+
+// do {
+//     let digit = num % 10;
+//     num = Math.floor(num / 10)
+//     if(digit === 5 || digit === 2 || digit === 3 || digit === 7){
+//         sum = sum + digit
+//     }
+    
+// } while (num > 0);
+
+// console.log(sum);
+
+
+
+
+// let num = 58329;
+
+// let sum = 0;
+
+// do {
+//     let digit = num % 10;
+//     num = Math.floor(num / 10)
+//     if(digit === 8 || digit === 9){
+//         sum = sum + digit;
+//     }
+    
+// } while (num > 0);
+
+// console.log(sum);
+
+
+
+// let num = 58329;
+// let sum = 0;
+// let count = 0;
+
+// do {
+//     let digit = num % 10;
+//     num = Math.floor(num / 10);
+
+//     sum = sum + digit;
+//     count++;
+
+// } while (num > 0);
+
+// let average = sum / count;
+
+// num = 58329;
+
+// let greatercount = 0;
+
+// do {
+//     let digit = num % 10;
+//     num = Math.floor(num / 10);
+
+//     if (digit > average) {
+//         greatercount++;
+//     }
+
+// } while (num > 0);
+
+// console.log("Average:", average);
+// console.log("Count:", greatercount);
+
+
+
+
+// let num = 74628;
+
+// let sum = 0;
+
+// do{
+//    let digit = num % 10;
+//    num = Math.floor(num / 10);
+//    if(digit % 2 === 0){
+//     sum = sum + digit
+//    }
+// }while(num > 0)
+
+// console.log("sum of even number", sum)
+
+
+
+
+// let num = 74628;
+
+// let oddcount = 0;
+
+// do{
+//    let digit = num % 10;
+//    num = Math.floor(num / 10);
+//    if(digit % 2 !== 0){
+//     oddcount ++;
+//    }
+// }while(num > 0)
+
+// console.log("sum of odd number", oddcount)
+
+
+
+// let num = 74628;
+
+// let largestdigit = 0;
+
+// do{
+//    let digit = num % 10;
+//    num = Math.floor(num / 10);
+//    if(digit > largestdigit){
+//     largestdigit = digit;
+//    }
+// }while(num > 0)
+
+// console.log("sum of Largest digit", largestdigit)
