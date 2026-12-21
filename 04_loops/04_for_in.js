@@ -483,3 +483,117 @@
 // }
 // let average = sum / count;
 // console.log(average)
+
+
+
+
+
+
+// let students = {
+//   student1: "Rahul",
+//   marks1: 45,
+//   student2: "Priya",
+//   marks2: 85,
+//   student3: "Amit",
+//   marks3: 30,
+//   student4: "Neha",
+//   marks4: 95,
+// };
+
+// let sum = 0;
+// let count = 0;
+
+// for(let key in students){
+//   if(typeof students[key] === "number" && students[key] % 2 !== 0){
+//     sum += students[key];
+//     count++
+//   }
+// }
+// let average = sum / count;
+// // console.log(average)
+
+// count = 0;
+
+// for(let key in students){
+// if (typeof students[key] === "number" && students[key] % 2 !== 0 && students[key] > average){
+//   count++;
+// }
+// }
+// console.log(count)
+
+
+
+// let students = {
+//   student1: "Rahul",
+//   marks1: 45,
+//   student2: "Priya",
+//   marks2: 85,
+//   student3: "Amit",
+//   marks3: 30,
+//   student4: "Neha",
+//   marks4: 95,
+// };
+
+// let sum = 0;
+// let count = 0;
+
+// for(let key in students){
+//   if(typeof students[key] === "number" && students[key] % 2 === 0){
+//     sum += students[key];
+//     count++
+//   }
+// }
+// let average = sum / count;
+// // console.log(average)
+
+// count = 0;
+
+// for(let key in students){
+// if (typeof students[key] === "number" && students[key] % 2 === 0 && students[key] < average){
+//   count++;
+// }
+// }
+// console.log(count)
+
+
+let students = {
+  student1: "Rahul",
+  marks1: 45,
+  student2: "Priya",
+  marks2: 85,
+  student3: "Amit",
+  marks3: 30,
+  student4: "Neha",
+  marks4: 95,
+};
+
+let sum = 0;
+let count = 0;
+
+for(let key in students){
+  if(typeof students[key] === "number" ){
+    sum += students[key];
+    count++
+  }
+}
+let average = sum / count;
+console.log(average)
+
+count = 0
+let highest = 0
+
+
+for(let key in students){
+if (typeof students[key] === "number" && students[key] > highest) {
+  highest = students[key];
+}
+}
+
+
+for(let key in students){
+  if(typeof students[key] === "number" && students[key] > average && students[key] < highest){
+    count ++;
+  }
+}
+
+console.log(count)
