@@ -259,7 +259,6 @@
 // }
 // console.log("failed students:", count);
 
-
 // let students = {
 //   student1: "Rahul",
 //   marks1: 45,
@@ -270,9 +269,7 @@
 //   student4: "Neha",
 //   marks4: 95,
 // };
-
 // let count = 0;
-
 // for (let key in students) {
 //   if (typeof students[key] === "number" && students[key] >= 80) {
 //     count++;
@@ -280,8 +277,6 @@
 // }
 // console.log("excellent students:", count);
 
-
-
 // let students = {
 //   student1: "Rahul",
 //   marks1: 45,
@@ -292,9 +287,7 @@
 //   student4: "Neha",
 //   marks4: 95,
 // };
-
 // let count = 0;
-
 // for (let key in students) {
 //   if (typeof students[key] === "number" && students[key] % 2 === 0) {
 //     count++;
@@ -302,7 +295,6 @@
 // }
 // console.log("Students with Even Marks:", count);
 
-
 // let students = {
 //   student1: "Rahul",
 //   marks1: 45,
@@ -313,9 +305,7 @@
 //   student4: "Neha",
 //   marks4: 95,
 // };
-
 // let count = 0;
-
 // for (let key in students) {
 //   if (typeof students[key] === "number" && students[key] % 2 !== 0) {
 //     count++;
@@ -323,7 +313,6 @@
 // }
 // console.log("Students with Even Marks:", count);
 
-
 // let students = {
 //   student1: "Rahul",
 //   marks1: 45,
@@ -334,9 +323,7 @@
 //   student4: "Neha",
 //   marks4: 95,
 // };
-
 // let highest = 0;
-
 // for (let key in students) {
 //   if (typeof students[key] === "number" && students[key] % 2 === 0 && students[key] > highest ) {
 //     highest = students[key];
@@ -344,7 +331,6 @@
 // }
 // console.log("Highest Even Marks:", highest); 
 
-
 // let students = {
 //   student1: "Rahul",
 //   marks1: 45,
@@ -355,9 +341,7 @@
 //   student4: "Neha",
 //   marks4: 95,
 // };
-
 // let lowest = 100;
-
 // for (let key in students) {
 //   if (typeof students[key] === "number" && students[key] % 2 !== 0 && students[key] < lowest ) {
 //     lowest = students[key];
@@ -365,7 +349,6 @@
 // }
 // console.log("lowest odd Marks:", lowest); 
 
-
 // let students = {
 //   student1: "Rahul",
 //   marks1: 45,
@@ -376,9 +359,7 @@
 //   student4: "Neha",
 //   marks4: 95,
 // };
-
 // let sum = 0;
-
 // for(let key in students){
 //   if(typeof students[key] === "number" && students[key] % 2 === 0){
 //     sum += students[key];
@@ -386,9 +367,6 @@
 // }
 // console.log(sum)
 
-
-
-
 // let students = {
 //   student1: "Rahul",
 //   marks1: 45,
@@ -399,9 +377,7 @@
 //   student4: "Neha",
 //   marks4: 95,
 // };
-
 // let sum = 0;
-
 // for(let key in students){
 //   if(typeof students[key] === "number" && students[key] % 2 !== 0){
 //     sum += students[key];
@@ -409,9 +385,6 @@
 // }
 // console.log(sum)
 
-
-
-
 // let students = {
 //   student1: "Rahul",
 //   marks1: 45,
@@ -422,11 +395,8 @@
 //   student4: "Neha",
 //   marks4: 95,
 // };
-
 // let sum = 0;
-
 // let count = 0;
-
 // for(let key in students){
 //   if(typeof students[key] === "number" && students[key] % 2 === 0){
 //     sum += students[key];
@@ -436,7 +406,6 @@
 // let average = sum / count;
 // console.log(average)
 
-
 // let students = {
 //   student1: "Rahul",
 //   marks1: 45,
@@ -447,10 +416,8 @@
 //   student4: "Neha",
 //   marks4: 95,
 // };
-
 // let sum = 0;
 // let count = 0;
-
 // for(let key in students){
 //   if(typeof students[key] === "number" && students[key] % 2 !== 0){
 //     sum += students[key];
@@ -460,11 +427,6 @@
 // let average = sum / count;
 // console.log(average)
 
-
-
-
-
-
 // let students = {
 //   student1: "Rahul",
 //   marks1: 45,
@@ -475,10 +437,8 @@
 //   student4: "Neha",
 //   marks4: 95,
 // };
-
 // let sum = 0;
 // let count = 0;
-
 // for(let key in students){
 //   if(typeof students[key] === "number" && students[key] % 2 !== 0){
 //     sum += students[key];
@@ -487,9 +447,7 @@
 // }
 // let average = sum / count;
 // // console.log(average)
-
 // count = 0;
-
 // for(let key in students){
 // if (typeof students[key] === "number" && students[key] % 2 !== 0 && students[key] > average){
 //   count++;
@@ -497,8 +455,6 @@
 // }
 // console.log(count)
 
-
-
 // let students = {
 //   student1: "Rahul",
 //   marks1: 45,
@@ -509,10 +465,8 @@
 //   student4: "Neha",
 //   marks4: 95,
 // };
-
 // let sum = 0;
 // let count = 0;
-
 // for(let key in students){
 //   if(typeof students[key] === "number" && students[key] % 2 === 0){
 //     sum += students[key];
@@ -521,9 +475,7 @@
 // }
 // let average = sum / count;
 // // console.log(average)
-
 // count = 0;
-
 // for(let key in students){
 // if (typeof students[key] === "number" && students[key] % 2 === 0 && students[key] < average){
 //   count++;
@@ -531,7 +483,6 @@
 // }
 // console.log(count)
 
-
 // let students = {
 //   student1: "Rahul",
 //   marks1: 45,
@@ -542,10 +493,8 @@
 //   student4: "Neha",
 //   marks4: 95,
 // };
-
 // let sum = 0;
 // let count = 0;
-
 // for(let key in students){
 //   if(typeof students[key] === "number" ){
 //     sum += students[key];
@@ -554,26 +503,19 @@
 // }
 // let average = sum / count;
 // console.log(average)
-
 // count = 0
 // let highest = 0
-
-
 // for(let key in students){
 // if (typeof students[key] === "number" && students[key] > highest) {
 //   highest = students[key];
 // }
 // }
-
-
 // for(let key in students){
 //   if(typeof students[key] === "number" && students[key] > average && students[key] < highest){
 //     count ++;
 //   }
 // }
-
 // console.log(count)
-
 
 // let students = {
 //   student1: "Rahul",
@@ -585,10 +527,8 @@
 //   student4: "Neha",
 //   marks4: 95,
 // };
-
 // let sum = 0;
 // let count = 0;
-
 // for(let key in students){
 //   if(typeof students[key] === "number" ){
 //     sum += students[key];
@@ -597,17 +537,13 @@
 // }
 // let average = sum / count;
 // console.log(average)
-
 // count = 0
 // let lowest = 100
-
-
 // for (let key in students) {
 //   if (typeof students[key] === "number" && students[key] < lowest) {
 //     lowest = students[key];
 //   }
 // }
-
 // for(let key in students){
 //   if(typeof students[key] === "number" && students[key] < average && students[key] > lowest){
 //     count ++;
@@ -615,10 +551,6 @@
 // }
 // console.log(count)
 
-
-
-
-
 // let students = {
 //   student1: "Rahul",
 //   marks1: 45,
@@ -629,11 +561,8 @@
 //   student4: "Neha",
 //   marks4: 95,
 // };
-
 // let sum = 0;
 // let count = 0;
-
-
 // for(let key in students){
 //   if(typeof students[key] === "number"){
 //     sum += students[key];
@@ -642,9 +571,7 @@
 // }
 // let average = sum / count
 // console.log(average);
-
 // sum = 0
-
 // for(let key in students){
 //   if(typeof students[key] === "number" && students[key] > average){
 //     sum += students[key];
@@ -652,7 +579,6 @@
 // }
 // console.log(sum)
 
-
 // let students = {
 //   student1: "Rahul",
 //   marks1: 45,
@@ -663,11 +589,8 @@
 //   student4: "Neha",
 //   marks4: 95,
 // };
-
 // let sum = 0;
 // let count = 0;
-
-
 // for(let key in students){
 //   if(typeof students[key] === "number"){
 //     sum += students[key];
@@ -676,9 +599,7 @@
 // }
 // let average = sum / count
 // console.log(average);
-
 // sum = 0
-
 // for(let key in students){
 //   if(typeof students[key] === "number" && students[key] === average){
 //    sum ++;
@@ -696,11 +617,8 @@
 //   student4: "Neha",
 //   marks4: 95,
 // };
-
 // let sum = 0;
 // let count = 0;
-
-
 // for(let key in students){
 //   if(typeof students[key] === "number"){
 //     sum += students[key];
@@ -709,18 +627,13 @@
 // }
 // let average = sum / count
 // console.log(average);
-
 // sum = 0
-
 // for(let key in students){
 //   if(typeof students[key] === "number" && students[key] !== average){
 //    sum ++;
 //   }
 // }
 // console.log(sum)
-
-
-
 
 // let students = {
 //   student1: "Rahul",
@@ -732,11 +645,8 @@
 //   student4: "Neha",
 //   marks4: 95,
 // };
-
 // let sum = 0;
 // let count = 0;
-
-
 // for(let key in students){
 //   if(typeof students[key] === "number"){
 //     sum += students[key];
@@ -745,9 +655,7 @@
 // }
 // let average = sum / count
 // console.log(average);
-
 // sum = 0
-
 // for(let key in students){
 //   if(typeof students[key] === "number" && students[key] < average){
 //    sum += students[key]
@@ -765,11 +673,8 @@
 //   student4: "Neha",
 //   marks4: 95,
 // };
-
 // let sum = 0;
 // let count = 0;
-
-
 // for(let key in students){
 //   if(typeof students[key] === "number"){
 //     sum += students[key];
@@ -778,9 +683,7 @@
 // }
 // let average = sum / count
 // console.log(average);
-
 // count = 0
-
 // for(let key in students){
 //   if(typeof students[key] === "number" && students[key] >= 40 && students[key] <= 90){
 //    count ++
@@ -798,11 +701,8 @@
 //   student4: "Neha",
 //   marks4: 95,
 // };
-
 // let sum = 0;
 // let count = 0;
-
-
 // for(let key in students){
 //   if(typeof students[key] === "number"){
 //     sum += students[key];
@@ -811,9 +711,7 @@
 // }
 // let average = sum / count
 // console.log(average);
-
 // count = 0
-
 // for(let key in students){
 //   if(typeof students[key] === "number" && (students[key] < 40 || students[key] > 90)){
 //    count ++
@@ -832,28 +730,21 @@
 //   student4: "Neha",
 //   marks4: 95,
 // };
-
 // let count = 0;
 // let even = 0;
 // let odd = 0;
-
 // for(let key in students){
 //   if(typeof students[key] === "number" && students[key] %2 === 0){
 //     even++;
 //   }
 // }
-
-
 // console.log(even)
-
 // for(let key in students){
 //   if(typeof students[key] === "number" && students[key] %2 !== 0){
 //     odd++;
 //   }
 // }
-
 // console.log(odd)
-
 
 // let students = {
 //   student1: "Rahul",
@@ -865,18 +756,13 @@
 //   student4: "Neha",
 //   marks4: 95,
 // };
-
 // let sum = 0
-
 // for (let key in students){
 //   if(typeof students[key] === "number"){
 //     sum += students[key]
 //   }
 // }
-
 // console.log(sum)
-
-
 
 // let students = {
 //   student1: "Rahul",
@@ -888,15 +774,12 @@
 //   student4: "Neha",
 //   marks4: 95,
 // };
-
 // let count = 0
-
 // for (let key in students){
 //   if(typeof students[key] === "number" && students[key] >= 50){
 //     count ++
 //   }
 // }
-
 // console.log(count)
 
 // let students = {
@@ -909,16 +792,13 @@
 //   student4: "Neha",
 //   marks4: 95,
 // };
-
 // let highest = 0;
-
 // for (let key in students){
 //   if(typeof students[key] === "number" && students[key] > highest){
 //     students[key] > highest
 //     highest = students[key];
 //   }
 // }
-
 // console.log(highest)
 
 // let students = {
@@ -940,7 +820,26 @@
 // }
 // console.log(lowest)
 
-
+// let students = {
+//   student1: "Rahul",
+//   marks1: 45,
+//   student2: "Priya",
+//   marks2: 85,
+//   student3: "Amit",
+//   marks3: 30,
+//   student4: "Neha",
+//   marks4: 95,
+// };
+// let sum = 0;
+// let count = 0;
+// for (let key in students){
+//   if(typeof students[key] === "number"){
+//     sum += students[key];
+//     count ++;
+//   }
+// }
+// let average = sum / count;
+// console.log(average)
 
 // let students = {
 //   student1: "Rahul",
@@ -952,10 +851,8 @@
 //   student4: "Neha",
 //   marks4: 95,
 // };
-
 // let sum = 0;
 // let count = 0;
-
 // for (let key in students){
 //   if(typeof students[key] === "number"){
 //     sum += students[key];
@@ -964,36 +861,7 @@
 // }
 // let average = sum / count;
 // console.log(average)
-
-
-
-
-// let students = {
-//   student1: "Rahul",
-//   marks1: 45,
-//   student2: "Priya",
-//   marks2: 85,
-//   student3: "Amit",
-//   marks3: 30,
-//   student4: "Neha",
-//   marks4: 95,
-// };
-
-// let sum = 0;
-// let count = 0;
-
-// for (let key in students){
-//   if(typeof students[key] === "number"){
-//     sum += students[key];
-//     count ++;
-//   }
-// }
-// let average = sum / count;
-// console.log(average)
-
-
 // count = 0;
-
 // for (let key in students){
 //   if(typeof students[key] === "number" && students[key] > average){
 //     students[key] > average;
@@ -1002,6 +870,34 @@
 // }
 // console.log(count)
 
+// let students = {
+//   student1: "Rahul",
+//   marks1: 45,
+//   student2: "Priya",
+//   marks2: 85,
+//   student3: "Amit",
+//   marks3: 30,
+//   student4: "Neha",
+//   marks4: 95,
+// };
+// let sum = 0;
+// let count = 0;
+// for (let key in students){
+//   if(typeof students[key] === "number"){
+//     sum += students[key];
+//     count ++;
+//   }
+// }
+// let average = sum / count;
+// console.log(average)
+// let highest = 0;
+// sum = 0;
+// for (let key in students){
+//   if(typeof students[key] === "number" && students[key] > average){
+//     sum += students[key];
+//   }
+// }
+// console.log(sum)
 
 // let students = {
 //   student1: "Rahul",
@@ -1013,10 +909,8 @@
 //   student4: "Neha",
 //   marks4: 95,
 // };
-
 // let sum = 0;
 // let count = 0;
-
 // for (let key in students){
 //   if(typeof students[key] === "number"){
 //     sum += students[key];
@@ -1025,18 +919,13 @@
 // }
 // let average = sum / count;
 // console.log(average)
-
-
-// let highest = 0;
-// sum = 0;
-
+// count = 0;
 // for (let key in students){
-//   if(typeof students[key] === "number" && students[key] > average){
-//     sum += students[key];
+//   if(typeof students[key] === "number" && students[key] < average){
+//     count ++
 //   }
 // }
-// console.log(sum)
-
+// console.log(count)
 
 let students = {
   student1: "Rahul",
@@ -1048,10 +937,8 @@ let students = {
   student4: "Neha",
   marks4: 95,
 };
-
 let sum = 0;
 let count = 0;
-
 for (let key in students){
   if(typeof students[key] === "number"){
     sum += students[key];
@@ -1060,13 +947,13 @@ for (let key in students){
 }
 let average = sum / count;
 console.log(average)
-
-count = 0;
-
+sum = 0;
 for (let key in students){
   if(typeof students[key] === "number" && students[key] < average){
-    count ++
-
+    sum += students[key]
+    count ++;
   }
 }
-console.log(count)
+console.log(sum)
+
+
