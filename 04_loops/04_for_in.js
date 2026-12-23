@@ -974,6 +974,23 @@
 // }
 // console.log(count)
 
+// let students = {
+//   student1: "Rahul",
+//   marks1: 45,
+//   student2: "Priya",
+//   marks2: 85,
+//   student3: "Amit",
+//   marks3: 30,
+//   student4: "Neha",
+//   marks4: 95,
+// };
+// let count = 0;
+// for (let key in students){
+//   if(typeof students[key] === "number" && students[key] < 50){
+//     count ++;
+//   }
+// }
+// console.log(count)
 
 let students = {
   student1: "Rahul",
@@ -986,12 +1003,12 @@ let students = {
   marks4: 95,
 };
 
-let count = 0;
+let sum = 0;
 
 for (let key in students){
-  if(typeof students[key] === "number" && students[key] < 50){
-    count ++;
+  if(typeof students[key] === "number" && students[key] % 2 === 0){
+    sum += students[key];
   }
 }
 
-console.log(count)
+console.log(sum)
