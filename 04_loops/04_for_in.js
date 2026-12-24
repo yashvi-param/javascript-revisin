@@ -1064,6 +1064,24 @@
 // }
 // console.log(count)
 
+// let students = {
+//   student1: "Rahul",
+//   marks1: 45,
+//   student2: "Priya",
+//   marks2: 85,
+//   student3: "Amit",
+//   marks3: 30,
+//   student4: "Neha",
+//   marks4: 95,
+// };
+// let highest = 0;
+// for (let key in students){
+//   if(typeof students[key] === "number" && students[key] % 2 === 0 && students[key] > highest){
+//     highest = students[key]
+//   }
+// }
+// console.log(highest)
+
 let students = {
   student1: "Rahul",
   marks1: 45,
@@ -1075,12 +1093,12 @@ let students = {
   marks4: 95,
 };
 
-let highest = 0;
+let lowest = 100;
 
 for (let key in students){
-  if(typeof students[key] === "number" && students[key] % 2 === 0 && students[key] > highest){
-    highest = students[key]
+  if(typeof students[key] === "number" && students[key] % 2 !== 0 && students[key] < lowest){
+    lowest = students[key]
   }
 }
 
-console.log(highest)
+console.log(lowest)
