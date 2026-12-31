@@ -1281,3 +1281,28 @@
 // let diffrence = highest - lowest;
 // console.log(diffrence);
 
+let students = {
+  student1: "Rahul",
+  marks1: 45,
+  student2: "Priya",
+  marks2: 85,
+  student3: "Amit",
+  marks3: 30,
+  student4: "Neha",
+  marks4: 95,
+};
+let highest = 0;
+let secondHighest = 0;
+let count = 0;
+for (let key in students) {
+  if (typeof students[key] === "number" && students[key] > highest) {
+    secondHighest = highest;
+    highest = students[key];
+  }
+}
+for (let key in students) {
+  if (typeof students[key] === "number" && students[key] > secondHighest) {
+    count++;
+  }
+}
+console.log(count);
