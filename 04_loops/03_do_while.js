@@ -459,18 +459,3 @@
 
 // console.log("sum of odd number", oddcount)
 
-
-
-let num = 74628;
-
-let largestdigit = 0;
-
-do{
-   let digit = num % 10;
-   num = Math.floor(num / 10);
-   if(digit > largestdigit){
-    largestdigit = digit;
-   }
-}while(num > 0)
-
-console.log("sum of Largest digit", largestdigit)

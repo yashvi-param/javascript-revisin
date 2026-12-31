@@ -238,7 +238,6 @@
 // }
 // console.log("passed students:", count);
 
-
 // let students = {
 //   student1: "Rahul",
 //   marks1: 45,
@@ -329,7 +328,7 @@
 //     highest = students[key];
 //   }
 // }
-// console.log("Highest Even Marks:", highest); 
+// console.log("Highest Even Marks:", highest);
 
 // let students = {
 //   student1: "Rahul",
@@ -347,7 +346,7 @@
 //     lowest = students[key];
 //   }
 // }
-// console.log("lowest odd Marks:", lowest); 
+// console.log("lowest odd Marks:", lowest);
 
 // let students = {
 //   student1: "Rahul",
@@ -718,7 +717,6 @@
 //   }
 // }
 // console.log(count)
-
 
 // let students = {
 //   student1: "Rahul",
@@ -1229,31 +1227,57 @@
 // }
 // console.log(diffrence)
 
-let students = {
-  student1: "Rahul",
-  marks1: 45,
-  student2: "Priya",
-  marks2: 85,
-  student3: "Amit",
-  marks3: 30,
-  student4: "Neha",
-  marks4: 95,
-};
-let lowest = 100;
-let secondlowest = 100;
-let highest = 0;
-for (let key in students){
-  if(typeof students[key] === "number" && students[key] > highest){
-     highest = students[key];
-  }
-}
-for (let key in students){
-  if(typeof students[key] === "number" && students[key] < lowest){
-    secondlowest = lowest;
-     lowest = students[key];
-  }else if(typeof students[key] === "number" && students[key] < secondlowest){
-    secondlowest = students[key];;
-  }
-}
-let sum = highest + secondlowest;
-console.log(sum)
+// let students = {
+//   student1: "Rahul",
+//   marks1: 45,
+//   student2: "Priya",
+//   marks2: 85,
+//   student3: "Amit",
+//   marks3: 30,
+//   student4: "Neha",
+//   marks4: 95,
+// };
+// let lowest = 100;
+// let secondlowest = 100;
+// let highest = 0;
+// for (let key in students){
+//   if(typeof students[key] === "number" && students[key] > highest){
+//      highest = students[key];
+//   }
+// }
+// for (let key in students){
+//   if(typeof students[key] === "number" && students[key] < lowest){
+//     secondlowest = lowest;
+//      lowest = students[key];
+//   }else if(typeof students[key] === "number" && students[key] < secondlowest){
+//     secondlowest = students[key];;
+//   }
+// }
+// let sum = highest + secondlowest;
+// console.log(sum)
+
+// let students = {
+//   student1: "Rahul",
+//   marks1: 45,
+//   student2: "Priya",
+//   marks2: 85,
+//   student3: "Amit",
+//   marks3: 30,
+//   student4: "Neha",
+//   marks4: 95,
+// };
+// let lowest = 100;
+// let highest = 0;
+// for (let key in students) {
+//   if (typeof students[key] === "number" && students[key] > highest) {
+//     highest = students[key];
+//   }
+// }
+// for (let key in students) {
+//   if (typeof students[key] === "number" && students[key] < lowest) {
+//     lowest = students[key];
+//   }
+// }
+// let diffrence = highest - lowest;
+// console.log(diffrence);
+
