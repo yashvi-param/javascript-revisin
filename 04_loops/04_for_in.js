@@ -1118,6 +1118,42 @@
 // }
 // console.log(count)
 
+// let students = {
+//   student1: "Rahul",
+//   marks1: 45,
+//   student2: "Priya",
+//   marks2: 85,
+//   student3: "Amit",
+//   marks3: 30,
+//   student4: "Neha",
+//   marks4: 95,
+// };
+// let sum = 0;
+// for (let key in students){
+//   if(typeof students[key] === "number" && students[key] >= 40 && students[key] <= 90){
+//     sum += students[key];
+//   }
+// }
+// console.log(sum)
+
+// let students = {
+//   student1: "Rahul",
+//   marks1: 45,
+//   student2: "Priya",
+//   marks2: 85,
+//   student3: "Amit",
+//   marks3: 30,
+//   student4: "Neha",
+//   marks4: 95,
+// };
+// let count = 0;
+// for (let key in students){
+//   if(typeof students[key] === "number" && (students[key] < 40 || students[key] > 90)){
+//     count ++;
+//   }
+// }
+// console.log(count)
+
 let students = {
   student1: "Rahul",
   marks1: 45,
@@ -1128,13 +1164,15 @@ let students = {
   student4: "Neha",
   marks4: 95,
 };
-
-let sum = 0;
+let Highest = 0;
+let secondHighest = 0;
 
 for (let key in students){
-  if(typeof students[key] === "number" && students[key] >= 40 && students[key] <= 90){
-    sum += students[key];
+  if(typeof students[key] === "number" && students[key] > Highest){
+    secondHighest = Highest;
+     Highest = students[key];
+  }else if(typeof students[key] === "number" && students[key] > secondHighest){
+    secondHighest = students[key];;
   }
 }
-
-console.log(sum)
+console.log(secondHighest)
