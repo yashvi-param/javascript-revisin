@@ -1307,6 +1307,33 @@
 // }
 // console.log(count);
 
+// let students = {
+//   student1: "Rahul",
+//   marks1: 45,
+//   student2: "Priya",
+//   marks2: 85,
+//   student3: "Amit",
+//   marks3: 30,
+//   student4: "Neha",
+//   marks4: 95,
+// };
+// let lowest = 100;
+// let secondlowest = 100;
+// let count = 0;
+
+// for (let key in students){
+//   if(typeof students[key] === "number" && students[key] < lowest){
+//     secondlowest = lowest;
+//      lowest = students[key];
+//   }
+// }
+// for (let key in students){
+//   if(typeof students[key] === "number" && students[key] < secondlowest){
+//     count ++;
+//   }
+//  }
+// console.log(count)
+
 let students = {
   student1: "Rahul",
   marks1: 45,
@@ -1317,19 +1344,25 @@ let students = {
   student4: "Neha",
   marks4: 95,
 };
-let lowest = 100;
-let secondlowest = 100;
-let count = 0;
 
-for (let key in students){
-  if(typeof students[key] === "number" && students[key] < lowest){
-    secondlowest = lowest;
-     lowest = students[key];
-  }
+let sum = 0;
+let count = 0;
+let average = 0;
+
+for(let key in students){
+  if(typeof students[key] === "number")
+    sum += students[key];
 }
-for (let key in students){
-  if(typeof students[key] === "number" && students[key] < secondlowest){
+for(let key in students){
+  if(typeof students[key] === "number")
     count ++;
-  }
- }
-console.log(count)
+}
+average = sum / count
+
+let aboveAverageSum = 0
+
+for(let key in students){
+  if(typeof students[key] === "number" && students[key] > average)
+    aboveAverageSum += students[key];
+}
+console.log( aboveAverageSum);
